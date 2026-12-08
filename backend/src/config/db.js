@@ -10,7 +10,8 @@ const pool = new Pool({
   password: process.env.DB_PASSWORD || '1111',
   max: 20,
   idleTimeoutMillis: 30000,
-  connectionTimeoutMillis: 2000,
+  connectionTimeoutMillis: 10000,
+  ssl: process.env.DB_SSL === 'true' ? { rejectUnauthorized: false } : false,
 });
 
 const requestContext = new AsyncLocalStorage();
