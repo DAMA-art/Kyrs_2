@@ -11,9 +11,11 @@ import './styles/global.css';
 
 dayjs.locale('ru');
 
+const basename = (import.meta.env.BASE_URL || '/').replace(/\/$/, '');
+
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename={basename}>
       <ConfigProvider locale={ruRU}>
         <AntApp>
           <App />
