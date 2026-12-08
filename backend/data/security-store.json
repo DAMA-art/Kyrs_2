@@ -1,0 +1,81 @@
+{
+  "grants": {
+    "content_manager": [
+      "catalog",
+      "collections",
+      "statistics"
+    ],
+    "billing": [
+      "billing",
+      "statistics"
+    ],
+    "marketer": [
+      "collections",
+      "marketing",
+      "statistics"
+    ]
+  },
+  "keys": [
+    {
+      "id": "key-bcrypt",
+      "algorithm": "bcrypt",
+      "policy": "admin",
+      "status": "active",
+      "createdAt": "2026-11-09T14:58:00.000Z"
+    }
+  ],
+  "protection": [
+    {
+      "id": "rule-92d35a",
+      "object": "Данные зрителя",
+      "storage": "Хранить не дольше срока оказания услуг",
+      "protection": "Шифрование и разграничение доступа"
+    },
+    {
+      "id": "viewer-data",
+      "object": "Данные зрителя",
+      "storage": "Хранение не дольше срока, необходимого для оказания услуг",
+      "protection": "Шифрование и разграничение доступа"
+    },
+    {
+      "id": "payments",
+      "object": "Платёжные данные",
+      "storage": "Хранить в защищённом контуре",
+      "protection": "Аудит доступа и резервное копирование"
+    }
+  ],
+  "metrics": [
+    {
+      "id": 1795879071892,
+      "takenAt": "2026-11-28T15:17:51.892Z",
+      "readSpeed": 0.1,
+      "writeSpeed": 35.7,
+      "load": 0.05,
+      "availability": "Работает"
+    },
+    {
+      "id": 1795876731302,
+      "takenAt": "2026-11-28T14:38:51.302Z",
+      "readSpeed": 0.2,
+      "writeSpeed": 39.3,
+      "load": 0.03,
+      "availability": "Работает"
+    },
+    {
+      "id": 1795875890757,
+      "takenAt": "2026-11-28T14:24:50.757Z",
+      "readSpeed": 0.1,
+      "writeSpeed": 40.4,
+      "load": 0.01,
+      "availability": "Работает"
+    },
+    {
+      "id": 1795875877889,
+      "takenAt": "2026-11-28T14:24:37.889Z",
+      "readSpeed": 0.1,
+      "writeSpeed": 40.5,
+      "load": 0.03,
+      "availability": "Работает"
+    }
+  ]
+}
